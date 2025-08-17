@@ -1,0 +1,6 @@
+PyCharmProjects/
+*.csv
+.DS_Store
+.idea/
+.venv/
+*.pyc
